@@ -80,10 +80,6 @@ It can be deployed using platforms such as:
 
 For the Linux practice server, a static server can also be managed using PM2.
 
-## Live Application
-
-**Live URL:** Add your deployed website URL here after successful deployment.
-
 ## GitHub Repository
 
 https://github.com/Prathamv23/cloudus_week1
